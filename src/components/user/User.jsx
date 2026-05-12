@@ -12,6 +12,7 @@ const User = ({ user }) => {
         borderRadius: "10px",
         padding: "10px",
         margin: "10px"
+        
     }
 
     return (
